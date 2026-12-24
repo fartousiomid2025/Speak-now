@@ -1,0 +1,6 @@
+{
+  "name": "Speak Now 1 English",
+  "description": "پلتفرم آفلاین آموزش زبان انگلیسی دوره Speak Now 1 برای کامپیوتر و آیفون با مدیریت فایل‌های PDF، صوت و ویدیو، کتابخانه محلی، درس‌ها و تمرین و آزمون.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
